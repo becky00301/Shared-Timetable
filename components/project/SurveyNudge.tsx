@@ -40,7 +40,7 @@ export function SurveyNudge({ enabled }: { enabled: boolean }) {
   return (
     <div
       role="status"
-      className={`fixed inset-x-3 bottom-[76px] z-[45] mx-auto flex max-w-md items-center gap-2 rounded-2xl border border-[var(--accent)]/25 bg-background/95 py-2 pl-3 pr-3 text-sm shadow-[0_10px_30px_-10px_oklch(0_0_0/30%)] backdrop-blur-md transition duration-300 ease-out motion-reduce:transition-none lg:bottom-5 ${
+      className={`fixed inset-x-3 bottom-[76px] z-[45] mx-auto hidden max-w-md lg:flex items-center gap-2 rounded-2xl border border-[var(--accent)]/25 bg-background/95 py-2 pl-3 pr-3 text-sm shadow-[0_10px_30px_-10px_oklch(0_0_0/30%)] backdrop-blur-md transition duration-300 ease-out motion-reduce:transition-none lg:bottom-5 ${
         shown ? "translate-y-0 opacity-100" : "pointer-events-none translate-y-3 opacity-0"
       }`}
     >
